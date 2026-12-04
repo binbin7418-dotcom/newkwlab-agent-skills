@@ -63,10 +63,10 @@ Subscribe on the listing, then copy your key from your RapidAPI dashboard. One k
 
 | API | Subscribe | Free tier |
 |---|---|---|
-| EmailCheck | https://rapidapi.com/binbin7418/api/emailcheck-email-validation-api?utm_source=github&utm_medium=referral&utm_campaign=20261130-newkwlab-agent-skills  | 100 calls/mo |
-| Page2MD | https://rapidapi.com/binbin7418/api/page2md-url-to-clean-markdown-api?utm_source=github&utm_medium=referral&utm_campaign=20261130-newkwlab-agent-skills | 100 calls/mo |
-| FoodFacts | https://rapidapi.com/binbin7418/api/foodfacts-product-nutrition-barcodes-and-food-search?utm_source=github&utm_medium=referral&utm_campaign=20261130-newkwlab-agent-skills | 500 calls/mo |
-| FlightScope | https://rapidapi.com/binbin7418/api/flightscope-live-flight-tracking-and-airport-data-api?utm_source=github&utm_medium=referral&utm_campaign=20261130-newkwlab-agent-skills | 50 calls/mo |
+| EmailCheck | https://rapidapi.com/binbin7418/api/emailcheck-email-validation-api?utm_source=github&utm_medium=referral&utm_campaign=20261204-newkwlab-agent-skills  | 100 calls/mo |
+| Page2MD | https://rapidapi.com/binbin7418/api/page2md-url-to-clean-markdown-api?utm_source=github&utm_medium=referral&utm_campaign=20261204-newkwlab-agent-skills | 100 calls/mo |
+| FoodFacts | https://rapidapi.com/binbin7418/api/foodfacts-product-nutrition-barcodes-and-food-search?utm_source=github&utm_medium=referral&utm_campaign=20261204-newkwlab-agent-skills | 500 calls/mo |
+| FlightScope | https://rapidapi.com/binbin7418/api/flightscope-live-flight-tracking-and-airport-data-api?utm_source=github&utm_medium=referral&utm_campaign=20261204-newkwlab-agent-skills | 50 calls/mo |
 
 ## The four APIs
 
